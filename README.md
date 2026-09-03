@@ -11,7 +11,7 @@
 <ul>
   <li>가천대학교 소프트웨어학과 (2023.03 ~ 휴학)</li>
   <li>UMC SpringBoot 9th 챌린저 수료 (2025.09 ~ 2026.02)</li>
-  <li>UMC SpringBoot 10th 파트장 (2026.02 ~ 2026.07 )</li>
+  <li>UMC SpringBoot 10th 파트장 (2026.02 ~ 2026.08 )</li>
 </ul>
 
 <hr width="92%">
